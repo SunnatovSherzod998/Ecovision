@@ -133,4 +133,5 @@ ecovision/
 - `data/` papkasida baza va yuklangan rasmlar saqlanadi — zaxira nusxa uchun shu papkani ko'chirib olish kifoya.
 - Demo rasmlar SVG ko'rinishida generatsiya qilingan (`data/uploads/demo_*.svg`).
 #   E c o v i s i o n  
+ #   E c c o v i s i o n  
  
